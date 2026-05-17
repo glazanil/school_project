@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Гимназия №41 | Информационный портал</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: rgb(242, 244, 247);
+            color: rgb(44, 62, 58);
+            line-height: 1.5;
+        }
+
+        h1, h2, h3 {
+            font-weight: 500;
+            letter-spacing: -0.3px;
+        }
+
+        .site-header {
+            background: rgb(47, 62, 70);
+            padding: 18px 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            border-bottom: 1px solid rgba(255,255,255,0.12);
+        }
+
+        .logo-area h1 {
+            font-size: 27px;
+            font-weight: 600;
+            color: white;
+            letter-spacing: -0.2px;
+            font-family: 'Inter', -apple-system, sans-serif;
+        }
+
+        .nav-menu {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-menu a {
+            color: rgb(240, 243, 245);
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            padding: 8px 18px;
+            transition: 0.2s ease;
+            border-radius: 40px;
+            background: transparent;
+            font-family: inherit;
+        }
+
+        .nav-menu a:hover {
+            background: rgba(255, 255, 255, 0.18);
+            transform: translateY(-1px);
+            color: white;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+
+        .main-card {
+            background: white;
+            border-radius: 0;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+            padding: 32px;
+            border: 1px solid rgb(229, 233, 236);
+        }
+
+        .info-grid {
+            display: flex;
+            gap: 32px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .photo-box {
+            flex: 1.2;
+            min-width: 240px;
+            background: rgb(255, 255, 255);
+            border: 1px solid rgb(226, 230, 234);
+            padding: 6px;
+        }
+
+        .photo-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .map-box {
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .map-box iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 290px;
+            border: 1px solid rgb(226, 230, 234);
+            background: rgb(251, 252, 253);
+        }
+
+        .contacts-block {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgb(233, 237, 240);
+        }
+
+        .contacts-block h3 {
+            font-size: 22px;
+            font-weight: 530;
+            color: rgb(45, 74, 67);
+            margin-bottom: 22px;
+        }
+
+        .contact-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            margin-bottom: 15px;
+            gap: 12px;
+        }
+
+        .contact-label {
+            font-weight: 600;
+            color: rgb(92, 110, 104);
+            min-width: 75px;
+            font-size: 15px;
+        }
+
+        .contact-value {
+            color: rgb(42, 59, 54);
+            font-size: 15px;
+            word-break: break-word;
+        }
+
+        .social-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            margin-top: 24px;
+        }
+
+        .social-link {
+            color: rgb(60, 107, 96);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgb(205, 219, 214);
+            padding-bottom: 2px;
+            transition: 0.2s;
+        }
+
+        .social-link:hover {
+            border-bottom-color: rgb(143, 171, 162);
+            color: rgb(44, 84, 73);
+        }
+
+        .site-footer {
+            text-align: center;
+            margin-top: 56px;
+            padding: 28px 20px;
+            border-top: 1px solid rgb(224, 229, 232);
+            font-size: 13px;
+            color: rgb(126, 145, 139);
+        }
+
+        @media (max-width: 740px) {
+            .site-header {
+                flex-direction: column;
+                text-align: center;
+                padding: 18px 20px;
+            }
+            .container {
+                padding: 24px 18px;
+            }
+            .main-card {
+                padding: 22px;
+            }
+            .info-grid {
+                flex-direction: column;
+                gap: 22px;
+            }
+            .contact-row {
+                flex-direction: column;
+                gap: 4px;
+            }
+            .contact-label {
+                min-width: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="site-header">
+    <div class="logo-area">
+        <h1>Гимназия №41</h1>
+    </div>
+    <div class="nav-menu">
+        <a href="#">Главная</a>
+        <a href="https://raspisanie.nikasoft.ru/59508586.html" target="_blank" rel="noopener">Расписание</a>
+        <a href="documents.html">Документы</a>
+        <a href="events.html">Мероприятия</a>
+    </div>
+</div>
+
+<div class="container">
+    <div class="main-card">
+        <div class="info-grid">
+            <div class="photo-box">
+                <img src="https://cdn.xn--80aapampemcchfmo7a3c9ehj.xn--p1ai/upload/webp/b4e/i42p7knub1bevsnfe0w4cea8e9zyezwm.webp" 
+                     alt="Гимназия №41 основное здание">
+            </div>
+            <div class="map-box">
+                <iframe 
+                    src="https://yandex.ru/map-widget/v1/?um=constructor%3A52147337e2461bf910de596cf384de9c7e90661975475fc51ae4ca5858e11838&amp;source=constructor" 
+                    style="width:100%; height:100%; min-height:290px;" 
+                    frameborder="0">
+                </iframe>
+            </div>
+        </div>
+
+        <div class="contacts-block">
+            <h3>Контакты</h3>
+            <div class="contact-row">
+                <span class="contact-label">Телефон:</span>
+                <span class="contact-value">+7 (495) 559-47-34</span>
+            </div>
+            <div class="contact-row">
+                <span class="contact-label">Email:</span>
+                <span class="contact-value">lbrc_gimnaziya41@mosreg.ru</span>
+            </div>
+            <div class="contact-row">
+                <span class="contact-label">Адрес:</span>
+                <span class="contact-value">г.о. Люберцы, ул. Лётчика Ларюшина, 8, к. Феникс</span>
+            </div>
+            <div class="social-row">
+                <a href="https://vk.com/lub.gimnazya41" class="social-link" target="_blank" rel="noopener">ВКонтакте</a>
+                <a href="https://max.ru/join/h-TFfhGj1jvjXJLvUd3DbqMC7-eMrZvXXvmNijGTZ-k" class="social-link" target="_blank" rel="noopener">MAX</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="site-footer">
+
+</div>
+
+</body>
+</html>
